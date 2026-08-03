@@ -1,5 +1,9 @@
 # Build a Movie Review API with DRF
 
+---
+
+![Image](https://nextwork.ai/courageous_orange_swift_hare/uploads/f55109e2-e987-45b2-ac75-94a748a58245_zkftehtl)
+
 ## Project Vision: Building a Production-Grade Movie Review API
 
 ### Goals and motivation

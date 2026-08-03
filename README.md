@@ -1,15 +1,4 @@
-<img src="https://cdn.prod.website-files.com/677c400686e724409a5a7409/6790ad949cf622dc8dcd9fe4_nextwork-logo-leather.svg" alt="NextWork" width="300" />
-
 # Build a Movie Review API with DRF
-
-**Project Link:** [View Project](https://nextwork.ai/projects/f55109e2-e987-45b2-ac75-94a748a58245)
-
-**Author:** huzihunter2782@yahoo.com  
-**Email:** huzihunter2782@yahoo.com
-
----
-
-![Image](https://nextwork.ai/courageous_orange_swift_hare/uploads/f55109e2-e987-45b2-ac75-94a748a58245_zkftehtl)
 
 ## Project Vision: Building a Production-Grade Movie Review API
 
@@ -95,4 +84,4 @@ I did this project today to learn how to work with nested serializers, variery o
 
 ---
 
-*Built with [NextWork](https://nextwork.ai) - [View this project](https://nextwork.ai/projects/f55109e2-e987-45b2-ac75-94a748a58245)*
+*All code in this repo is written by [Huzaifah Tariq Ahmed](https://github.com/huzaifahtariqahmed)*
